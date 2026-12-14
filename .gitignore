@@ -1,0 +1,43 @@
+﻿# Python environments
+**/venv/
+**/.venv/
+**/env/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+**/node_modules/
+**/dist/
+dist-ssr/
+
+# Databases
+*.db
+*.sqlite3
+chroma/
+chroma_db/
+notes_db/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Private files
+tasks.txt
+uploads/
+*.pdf
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

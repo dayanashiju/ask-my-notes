@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+groq
+chromadb
+pypdf
+python-dotenv
+python-multipart
+langchain
+langchain-groq
+langgraph
+google-genai
+pyaudio
